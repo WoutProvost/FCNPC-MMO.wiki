@@ -18,3 +18,11 @@ The latest version can be found on the [releases page](../releases).
 * Put the `FCNPC-MMO.inc` file in the `pawno/include` folder.
 * Put `#include <FCNPC-MMO>` in the filterscript/gamemode you want to use the include in.
 * Any [redefinitions](./Constants) should be put before `#include <FCNPC-MMO>`.
+
+## Special thanks
+Many people have (indirectly) contributed to make this system possible:
+- [OrMisicL](https://forum.sa-mp.com/member.php?u=197901) and [ZiGGi](https://forum.sa-mp.com/member.php?u=36935) (and any others who worked on this awesome plugin) for the [FCNPC](https://github.com/ziggi/FCNPC) plugin.
+- [Incognito](https://forum.sa-mp.com/member.php?u=925) for the [streamer](https://github.com/samp-incognito/samp-streamer-plugin) plugin used in (some of) the example scripts.
+- [Austin](https://forum.sa-mp.com/member.php?u=2790) and [[NoV]LaZ](https://forum.sa-mp.com/member.php?u=29025) for their [sound array](https://pastebin.com/A1PbQZPd) used in (some of) the example scripts.
+- SA-MP team for [SA-MP](https://www.sa-mp.com) and the server package.
+- Rockstar Games for [GTA San Andreas](https://www.rockstargames.com/sanandreas).
